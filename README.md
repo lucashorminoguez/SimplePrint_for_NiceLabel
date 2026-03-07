@@ -43,7 +43,7 @@ SimplePrint.exe "C:\Ruta\TuEtiqueta.nlbl" "Dato_Variable_1" "Dato_Variable_2"
 Punto de entrada. Utiliza un `Mutex` con prefijo `Global\\` para distinguir entre el modo servidor y cliente en cualquier sesión de usuario.
 
 ### `EjecutarBucleServidor`
-Inicializa el motor de impresión y mantiene un bucle abierto esperando conexiones en el pipe `SiscodPrintingPipe`.
+Inicializa el motor de impresión y mantiene un bucle abierto esperando conexiones en el pipe `SimplePrintPipe`.
 
 ### `EnviarMensajeAlServidor`
 Se ejecuta en modo cliente. Conecta al pipe existente y envía los argumentos de la línea de comandos unidos por el caracter pipe (`|`).
